@@ -1,0 +1,13 @@
+.apartado {
+    background-color: #ECE5E5;
+    color: #505050;
+    font-style: oblique;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+.lista-sin-puntos {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
